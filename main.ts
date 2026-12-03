@@ -59,7 +59,7 @@ function checkGate(text: string): { chars: number; lines: number } {
 
 const counts = checkGate(ENTRY);
 console.log(
-  `recipe OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} lines, all ${REQUIRED_PARTS.length} required parts present`,
+  `recipe OK: ${counts.chars} characters (gate ${MIN_CHARS}-${MAX_CHARS}), ${counts.lines} lines, all ${REQUIRED_PARTS.length} required parts present — wok's ready`,
 );
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
